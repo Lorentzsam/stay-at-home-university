@@ -1,0 +1,16 @@
+{
+  "admitted": {
+    "title": "录取通知书",
+    "greeting": "亲爱的",
+    "content": "恭喜您！经过我校招生委员会的严格审核，我们很高兴地通知您，您已被 Stay at Home University 正式录取。\n\n我们相信，您将在我们这里获得优质的教育体验，并在舒适的家庭环境中完成您的学业。\n\n请仔细阅读随附的入学须知，并按照要求完成相关手续。我们期待您的加入！",
+    "closing": "此致\n敬礼！",
+    "signature": "Stay at Home University\n招生办公室"
+  },
+  "rejected": {
+    "title": "申请结果通知",
+    "greeting": "亲爱的",
+    "content": "感谢您对 Stay at Home University 的关注和申请。\n\n经过我校招生委员会的认真审核，很遗憾地通知您，我们无法为您提供入学机会。\n\n这并不意味着您不够优秀，只是可能我们的教育模式不太适合您当前的情况。我们鼓励您继续追求您的教育目标，并祝您在未来的学习道路上一切顺利。",
+    "closing": "此致\n敬礼！",
+    "signature": "Stay at Home University\n招生办公室"
+  }
+}
